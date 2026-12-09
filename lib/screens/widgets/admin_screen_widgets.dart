@@ -748,10 +748,10 @@ class ProviderAvatar extends StatelessWidget {
     final palette = KeyAdminPalette.of(context);
     final (IconData icon, Color base, List<Color> grad) = switch (provider) {
       'google' => (
-               Icons.auto_awesome_rounded,
-               googleBrandBlue,
-               [googleBrandBlue, googleBrandBlueLight]
-             ),
+          Icons.auto_awesome_rounded,
+          googleBrandBlue,
+          [googleBrandBlue, googleBrandBlueLight]
+        ),
       'openrouter' => (
           Icons.alt_route_rounded,
           palette.accent,
