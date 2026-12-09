@@ -1,6 +1,7 @@
 import 'package:admin_api_key_manager/models/admin_api_key.dart';
 import 'package:admin_api_key_manager/models/admin_key_group.dart';
 import 'package:admin_api_key_manager/services/api_key_manager.dart';
+import 'package:admin_api_key_manager/src/provider_color_tokens.dart';
 import 'package:admin_api_key_manager/theme/key_admin_palette.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
@@ -41,7 +42,7 @@ class AdminKeyGroupsScreen extends StatelessWidget {
               height: 36,
               decoration: BoxDecoration(
                 gradient: LinearGradient(
-                  colors: [palette.accent, const Color(0xFF8B8CF8)],
+                  colors: [palette.accent, palette.accentBright],
                   begin: Alignment.topLeft,
                   end: Alignment.bottomRight,
                 ),
@@ -292,11 +293,11 @@ class _GroupCard extends StatelessWidget {
     final (IconData icon, List<Color> grad) = switch (group.provider) {
       'google' => (
           Icons.auto_awesome_rounded,
-          [const Color(0xFF4285F4), const Color(0xFF8AB4F8)]
+          [googleBrandBlue, googleBrandBlueLight]
         ),
       'openrouter' => (
           Icons.alt_route_rounded,
-          [palette.accent, const Color(0xFF8B8CF8)]
+          [palette.accent, palette.accentBright]
         ),
       _ => (
           Icons.lan_rounded,

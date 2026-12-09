@@ -97,7 +97,7 @@ class _AdminFreeModelsScreenState extends State<AdminFreeModelsScreen> {
               height: 36,
               decoration: BoxDecoration(
                 gradient: LinearGradient(
-                  colors: [palette.accent, const Color(0xFF8B8CF8)],
+                  colors: [palette.accent, palette.accentBright],
                   begin: Alignment.topLeft,
                   end: Alignment.bottomRight,
                 ),

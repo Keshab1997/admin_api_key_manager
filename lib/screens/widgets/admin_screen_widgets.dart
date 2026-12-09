@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:admin_api_key_manager/models/admin_api_key.dart';
 import 'package:admin_api_key_manager/services/key_pool_errors.dart';
+import 'package:admin_api_key_manager/src/provider_color_tokens.dart';
 import 'package:admin_api_key_manager/theme/key_admin_palette.dart';
 
 /// The read-only form of a key that the list needs: the live key plus the
@@ -747,14 +748,14 @@ class ProviderAvatar extends StatelessWidget {
     final palette = KeyAdminPalette.of(context);
     final (IconData icon, Color base, List<Color> grad) = switch (provider) {
       'google' => (
-          Icons.auto_awesome_rounded,
-          const Color(0xFF4285F4),
-          [const Color(0xFF4285F4), const Color(0xFF8AB4F8)]
-        ),
+               Icons.auto_awesome_rounded,
+               googleBrandBlue,
+               [googleBrandBlue, googleBrandBlueLight]
+             ),
       'openrouter' => (
           Icons.alt_route_rounded,
           palette.accent,
-          [palette.accent, const Color(0xFF8B8CF8)]
+          [palette.accent, palette.accentBright]
         ),
       _ => (
           Icons.lan_rounded,

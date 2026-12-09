@@ -14,6 +14,7 @@ class KeyAdminPalette extends ThemeExtension<KeyAdminPalette> {
     required this.danger,
     this.accent = const Color(0xFF6366F1),
     this.accentSoft = const Color(0xFFEEF2FF),
+    this.accentBright = const Color(0xFF8B8CF8),
   });
 
   final Color healthy;
@@ -26,6 +27,10 @@ class KeyAdminPalette extends ThemeExtension<KeyAdminPalette> {
   final Color accent;
   final Color accentSoft;
 
+  /// Brighter indigo that pairs with [accent] as the end stop of brand
+  /// gradients (title chips, avatars). Host-overridable like the rest.
+  final Color accentBright;
+
   /// Premium fallback tuned for contrast on both light/dark.
   /// Emerald / amber / rose — jewel tones that feel admin-grade, not alert-red.
   static const KeyAdminPalette fallback = KeyAdminPalette(
@@ -34,6 +39,7 @@ class KeyAdminPalette extends ThemeExtension<KeyAdminPalette> {
     danger: Color(0xFFE11D48),
     accent: Color(0xFF6366F1),
     accentSoft: Color(0xFFEEF2FF),
+    accentBright: Color(0xFF8B8CF8),
   );
 
   static KeyAdminPalette of(BuildContext context) =>
@@ -56,6 +62,7 @@ class KeyAdminPalette extends ThemeExtension<KeyAdminPalette> {
     Color? danger,
     Color? accent,
     Color? accentSoft,
+    Color? accentBright,
   }) {
     return KeyAdminPalette(
       healthy: healthy ?? this.healthy,
@@ -63,6 +70,7 @@ class KeyAdminPalette extends ThemeExtension<KeyAdminPalette> {
       danger: danger ?? this.danger,
       accent: accent ?? this.accent,
       accentSoft: accentSoft ?? this.accentSoft,
+      accentBright: accentBright ?? this.accentBright,
     );
   }
 
@@ -75,6 +83,7 @@ class KeyAdminPalette extends ThemeExtension<KeyAdminPalette> {
       danger: Color.lerp(danger, other.danger, t)!,
       accent: Color.lerp(accent, other.accent, t)!,
       accentSoft: Color.lerp(accentSoft, other.accentSoft, t)!,
+      accentBright: Color.lerp(accentBright, other.accentBright, t)!,
     );
   }
 }

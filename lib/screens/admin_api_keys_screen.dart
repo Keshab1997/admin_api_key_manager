@@ -672,11 +672,11 @@ class _AdminApiKeysScreenState extends State<AdminApiKeysScreen>
                           width: 42,
                           height: 42,
                           decoration: BoxDecoration(
-                            gradient: LinearGradient(
-                                colors: [
-                                  palette.accent,
-                                  const Color(0xFF8B8CF8)
-                                ],
+                                gradient: LinearGradient(
+                                    colors: [
+                                      palette.accent,
+                                      palette.accentBright
+                                    ],
                                 begin: Alignment.topLeft,
                                 end: Alignment.bottomRight),
                             borderRadius: BorderRadius.circular(12),
@@ -1198,7 +1198,7 @@ class _AdminApiKeysScreenState extends State<AdminApiKeysScreen>
               height: 36,
               decoration: BoxDecoration(
                 gradient: LinearGradient(
-                  colors: [palette.accent, const Color(0xFF8B8CF8)],
+                  colors: [palette.accent, palette.accentBright],
                   begin: Alignment.topLeft,
                   end: Alignment.bottomRight,
                 ),

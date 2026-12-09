@@ -423,6 +423,7 @@ class _LogsEmpty extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final palette = KeyAdminPalette.of(context);
     return Center(
       child: Padding(
         padding: const EdgeInsets.all(32),
@@ -446,7 +447,7 @@ class _LogsEmpty extends StatelessWidget {
                 size: 32,
                 color: filtered
                     ? theme.colorScheme.onSurfaceVariant
-                    : const Color(0xFF0EA67A),
+                    : palette.healthy,
               ),
             ),
             const SizedBox(height: 16),
